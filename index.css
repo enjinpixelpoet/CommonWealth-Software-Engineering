@@ -1,0 +1,42 @@
+*{
+font-family: Gill Sans;
+}
+h1 {
+color: black;
+font-size: 70px;
+}
+h2 {
+color: black;
+font-size: 38px;
+}
+h3 {
+color: black;
+font-size: 38px;
+}
+h4 {
+color: black;
+font-size: 38px;
+}
+p {
+font-size: 18px;
+color: black;
+}
+body {
+    background-color: #EBEBEB;
+}
+
+.hero-banner {
+ 
+  background-color: #FFCC00; 
+  
+  padding: 40px 20px;
+  text-align: center;
+  width: 100%;
+}
+
+.hero-banner h1 {
+  font-family: 'Gill Sans', 'Lucida Sans', sans-serif;
+  font-size: 70pt;
+  color: #1E1E1E; 
+  margin: 0;
+}
